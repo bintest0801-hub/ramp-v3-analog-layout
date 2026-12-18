@@ -8,7 +8,7 @@ Full-custom layout of \*\*RAMP\_V3\*\*, a ramp-based timing pulse generator, in 
 
 University course project — \*Analog IC Layout Engineering\*, Hanoi University of Industry (HaUI). Team of 3.
 
-
+**Project brief:** the instructor provided the transistor-level schematic of the whole circuit (device sizes included). The team's task was to draw the layout from it, with DRC clean and LVS match, and to keep the area as small as possible. **My role:** TODO
 
 \## Layout
 
@@ -120,9 +120,7 @@ Not done yet: circuit simulation (in preparation), comparison of alternative lay
 
 
 
-\## Notes
+## Notes
 
-
-
-The gpdk090 PDK and other licensed or course files are not included in this repository. Schematic images are not included either.
+The schematic is course material provided by the instructor, so it is not published here. The gpdk090 PDK and other licensed files are not included either.
 
