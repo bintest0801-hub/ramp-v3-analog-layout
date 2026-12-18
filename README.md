@@ -37,6 +37,22 @@ Additional views: \[view 1](images/02\_layout\_view\_1.png) · \[view 2](images/
 | Layout size | 75.21 × 14.75 µm (about 1109 µm²) |
 
 
+## Schematic (provided by the instructor)
+
+The transistor-level schematic below was provided by the instructor. My team's work was to draw the layout from it. It is shown here to relate the layout to the circuit.
+
+![RAMP_V3 top-level schematic](images/schematic/top.png)
+
+| Block | Schematic |
+|---|---|
+| Charge path (PMOS current mirror, `m = 15`) | [view](images/schematic/charge_path.png) |
+| Discharge path (NMOS current mirror, `m = 6`) and capacitor C0 | [view](images/schematic/discharge_path_c0.png) |
+| CP6 comparator | [view](images/schematic/cp6_comparator.png) |
+| SR_2V latch | [view](images/schematic/sr_2v_latch.png) |
+| XOR_2V gate | [view](images/schematic/xor_2v.png) |
+| NOT_2V inverter | [view](images/schematic/not_2v.png) |
+
+
 
 \## What the Circuit Does
 
@@ -122,5 +138,5 @@ Not done yet: circuit simulation (in preparation), comparison of alternative lay
 
 ## Notes
 
-The schematic is course material provided by the instructor, so it is not published here. The gpdk090 PDK and other licensed files are not included either.
+The schematic is course material provided by the instructor; the layout, DRC and LVS are the team's work. The gpdk090 PDK and other licensed files are not included in this repository.
 
